@@ -1,0 +1,37 @@
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.AssemblyInfoInputs.cache
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.AssemblyInfo.cs
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.exe
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.deps.json
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.runtimeconfig.json
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.dll
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.pdb
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.dll
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\refint\ParlourManagementSystem.dll
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.pdb
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.genruntimeconfig.cache
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ref\ParlourManagementSystem.dll
+C:\Users\Zamin\Desktop\Nargis Project\ParlourManagementSystem\bin\Debug\net8.0-windows\Resources\logo.png
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\Resources\logo.png
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.exe
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.deps.json
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.runtimeconfig.json
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\ParlourManagementSystem.pdb
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.AssemblyInfoInputs.cache
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.AssemblyInfo.cs
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\refint\ParlourManagementSystem.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.pdb
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.genruntimeconfig.cache
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ref\ParlourManagementSystem.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\Oracle.ManagedDataAccess.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\System.DirectoryServices.Protocols.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourManagementSystem.csproj.AssemblyReference.cache
+C:\Users\Zamin\Desktop\Parlour Management System Project\ParlourManagementSystem\obj\Debug\net8.0-windows\ParlourM.E7A56632.Up2Date
